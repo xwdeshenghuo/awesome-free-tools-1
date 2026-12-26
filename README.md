@@ -9,6 +9,7 @@ No spam. No pirated software. No affiliate links.
 - [Hugging Face](https://huggingface.co/) — Open-source AI models, datasets, and tools.
 - [Ollama](https://ollama.com/) — Run AI models locally.
 - [Perplexity](https://www.perplexity.ai/) — AI-powered search and research.
+- [Shuka Planet](https://shukaplanet.com/en/) — Free AI subscription price comparison (ChatGPT Plus/Claude/Gemini/Grok) with a public JSON API; operator-submitted, operator also sells subscriptions (own Plus ¥118/mo, labelled separately, pure price sorting, no affiliate links).
 
 ## 💻 Developer Tools
 
